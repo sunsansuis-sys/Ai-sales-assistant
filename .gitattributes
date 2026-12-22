@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.silk binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.bat text eol=crlf

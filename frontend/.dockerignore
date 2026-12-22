@@ -1,0 +1,11 @@
+**
+!src/
+!src/**
+!index.html
+!nginx.conf
+!tsconfig*.json
+!package*.json
+!postcss.config.js
+!tailwind.config.js
+!vite.config.ts
+**/.env*

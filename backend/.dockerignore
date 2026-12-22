@@ -1,0 +1,13 @@
+**
+!pyproject.toml
+!uv.lock
+!app/
+!app/**
+!scripts/
+!scripts/*.py
+!evaluation/
+!evaluation/*.json
+!evaluation/*.jsonl
+**/__pycache__
+**/.env*
+**/*.db
